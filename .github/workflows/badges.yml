@@ -1,5 +1,6 @@
-# Writes the numbers behind the README's release and downloads badges.
-# shields.io reads these two files instead of asking GitHub itself, so its
+# Writes the numbers behind the README's release and downloads badges, and the
+# paid version's downloads count read from anythinguseful.dev (sold.json).
+# shields.io reads these files instead of asking GitHub itself, so its
 # shared token pool running dry can no longer turn a badge into an error.
 name: badges
 
@@ -7,7 +8,7 @@ on:
   release:
     types: [published, edited, deleted]
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -31,6 +32,23 @@ jobs:
           mkdir -p out
           jq -n --arg m "$tag" '{schemaVersion: 1, label: "release", message: $m, color: "0969da"}' > out/release.json
           jq -n --arg m "$total" '{schemaVersion: 1, label: "downloads", message: $m, color: "1a7f37"}' > out/downloads.json
+          # The paid version's count. shields.io reading the site itself sometimes
+          # got a reply it could not use ("downloads invalid"), so the number is
+          # copied here; a failed read keeps the last good number.
+          sold=""
+          for i in 1 2 3; do
+            if body=$(curl -fsS --max-time 20 https://anythinguseful.dev/magrouper/api/sold.php) &&
+               echo "$body" | jq -e '.schemaVersion == 1 and (.message | test("^[0-9,]+$"))' >/dev/null; then
+              sold="$body"; break
+            fi
+            sleep 10
+          done
+          if [ -z "$sold" ]; then
+            sold=$(curl -fsS "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/badges/sold.json" || true)
+          fi
+          if [ -n "$sold" ]; then
+            echo "$sold" | jq '{schemaVersion: 1, label: "downloads", message: .message, color: "1a7f37"}' > out/sold.json
+          fi
           cat out/*.json
 
       - name: Publish them on the badges branch
@@ -42,6 +60,6 @@ jobs:
           git init -q -b badges
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add release.json downloads.json
+          git add *.json
           git commit -q -m "Badge numbers"
           git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/$GITHUB_REPOSITORY" badges

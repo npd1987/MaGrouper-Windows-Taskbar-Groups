@@ -22,11 +22,11 @@
 <th align="center">MaGrouper Classic 2.1.9</th>
 </tr>
 <tr>
-<td align="center">Native C++ &middot; 3.9 MB download<br>$3 once, every update included</td>
+<td align="center">Native C++ &middot; 4.1 MB download<br>$3 once, every update included</td>
 <td align="center">.NET / WPF &middot; about 48 MB download<br>Free, no longer updated</td>
 </tr>
 <tr>
-<td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.2 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fanythinguseful.dev%2Fmagrouper%2Fapi%2Fsold.php&label=downloads"></a></td>
+<td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.2 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fsold.json"></a></td>
 <td align="center"><a href="../../releases"><img alt="Classic downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fdownloads.json"></a></td>
 </tr>
 <tr>
@@ -330,6 +330,26 @@ Every app, file and folder in a group has its own start options, so one tile can
 
 ---
 
+## New since 2.2.0
+
+**Make a flyout look the way you like.** Solid color, gradient, see-through glass (Frosted or Clear) or Windows Mica, with a live preview and ready-made quick looks. Give every group one look, or give a group its own. The color button in the visual editor goes straight to a group's look.
+
+**Groups open with an animation.** Pick from five styles and set the speed, or turn it off. An optional switch counts the animation's time from your click, so a group is fully open sooner.
+
+**Duplicate a group** from its ⋯ menu, from its page, or with a right click in the side list. The copy is named the way Windows names a copy, "Work (2)", appears right above the original, and one Undo takes it back.
+
+**Pin to taskbar and Unpin from taskbar in every group menu.** Windows doesn't let an app pin or unpin itself, so MaGrouper walks you through it, and unpinning is a single step.
+
+**Choose when the pen and gear show.** Right click them on an open group to set it for that group or for every group. The groups that keep their own setting are listed right there, and a click on one opens its setting.
+
+**Custom settings, and Switch all to global.** A group's own settings sit together in its Custom settings card, marked Custom, and one click puts them all back on the global settings.
+
+**Undo and redo on more pages.** Settings, each group's page and Create & Manage groups each have their own undo and redo, and the change you undo scrolls into view and glows.
+
+The full list is in the [release notes](https://anythinguseful.dev/magrouper/changelog/).
+
+---
+
 ## What it does
 
 <table>
@@ -475,15 +495,15 @@ Each warm figure is the middle of six opens. The C++ times start when the click'
 
 | | C++ version | C# version |
 |---|---|---|
-| The setup program | **3.9 MB** | About 48 MB |
-| On disk once installed | **About 6 MB** | About 160 MB |
+| The setup program | **4.1 MB** | About 48 MB |
+| On disk once installed | **About 7 MB** | About 160 MB |
 | Files installed | **One program** and its menu icons | The program and about 240 runtime files |
 
 ### Optimization techniques
 
 The same rule as the C# version: the standard techniques, applied where a measurement said they were needed, and every saving below is a before and after on the same PC.
 
-- **No runtime at all.** The whole app is one 5.7 MB program in C++, with Windows' own C runtime underneath. There is nothing to start before your click is answered, which is most of why a cold open went from about 0.8 seconds to about a fifth of one.
+- **No runtime at all.** The whole app is one 6.8 MB program in C++, with Windows' own C runtime underneath. There is nothing to start before your click is answered, which is most of why a cold open went from about 0.8 seconds to about a fifth of one.
 - **One small program for every click.** A pinned group starts the same program, which hands the click to the copy already running down a named pipe and exits, before it has loaded anything it does not need. If no copy is running, that same process becomes the app.
 - **Loading late.** The parts of Windows a click does not need are loaded only when something asks for them: the shell, COM and the drawing libraries after the click is handed over, the accessibility interface only when a screen reader asks, the network library only for the update check. Taking the drawing libraries off the click's own start made every warm open about 4 to 7 ms quicker.
 - **Drawing without the graphics card's driver.** Every window is drawn in software and copied to the screen, so the graphics driver, which costs about 100 MB the moment it loads, never loads at all. The first open of a 14 app group went from **120 MB to 15 MB** with the warm open no slower.
@@ -500,7 +520,7 @@ The same rule as the C# version: the standard techniques, applied where a measur
 - **A very large group costs more**, as the table shows: 215 apps takes 59 ms where a dozen takes about 30.
 - **An open after a pause is a few ms slower**, because two seconds after a flyout closes its pages are handed back to Windows, which is what keeps Task Manager's figure under 1 MB: 3 to 10 ms, depending on the size of the group.
 - **Memory grows with what you have opened.** Each app's icon is kept once it has been read, so opening every app of a 215 app group takes the app from about 20 MB to about 57 MB, and it stays there rather than being read again.
-- **A cold open after a long gap, on a machine short of memory, is slower**, because Windows has to read the program off the disk first. At 6 MB there is much less to read than there was. Turning on "start with Windows" moves that cost to sign-in.
+- **A cold open after a long gap, on a machine short of memory, is slower**, because Windows has to read the program off the disk first. At 7 MB there is much less to read than there was. Turning on "start with Windows" moves that cost to sign-in.
 - **None of these numbers is flattered by the build.** They were taken on a release build of the same code the setup program installs, which differs only in the names it gives its folder and taskbar identity.
 
 ---
@@ -529,7 +549,7 @@ MaGrouper is a **one-time purchase**: pay once and it is yours, with every futur
 
 - Windows 11, 64 bit. It runs on Windows 10 but the taskbar behaves differently and is untested.
 - Nothing else. There is no runtime to install, and none inside the installer either.
-- About 6 MB on disk once installed.
+- About 7 MB on disk once installed.
 
 ---
 
