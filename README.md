@@ -22,11 +22,11 @@
 <th align="center">MaGrouper Classic 2.1.9</th>
 </tr>
 <tr>
-<td align="center">Native C++ &middot; 3.9 MB download<br>$3 once, every update included</td>
+<td align="center">Native C++ &middot; 4.1 MB download<br>$3 once, every update included</td>
 <td align="center">.NET / WPF &middot; about 48 MB download<br>Free, no longer updated</td>
 </tr>
 <tr>
-<td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.2 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fanythinguseful.dev%2Fmagrouper%2Fapi%2Fsold.php&label=downloads"></a></td>
+<td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.2 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fsold.json"></a></td>
 <td align="center"><a href="../../releases"><img alt="Classic downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fdownloads.json"></a></td>
 </tr>
 <tr>
@@ -177,7 +177,9 @@ Open a group, press the pen, and the flyout itself becomes editable in place.
   <sub>The list view, in two columns. The dimmed Teams tile is an app that is no longer installed.</sub>
 </p>
 
-Every one of those is a global setting with a per group override, so your groups can all match, or each one can be its own thing. Where a flyout opens is yours too: centered on its button, lined up on its left hand app, or lined up on its right hand app.
+**Give it a look.** A solid color, a gradient, see-through glass (Frosted or Clear) or Windows Mica, with a live preview and ready-made quick looks; the color button in the visual editor goes straight there. **And an opening animation**: five styles at the speed you choose, or none.
+
+Every one of those is a global setting with a per group override, so your groups can all match, or each one can be its own thing. A group's own choices sit together on its page under Custom settings, and Switch all to global puts them all back in one click. Even the pen and gear have a say: right click them to choose when they show, for one group or for all. Where a flyout opens is yours too: centered on its button, lined up on its left hand app, or lined up on its right hand app.
 
 ---
 
@@ -304,6 +306,8 @@ Every app, file and folder in a group has its own start options, so one tile can
 
 **Export your groups to a file**, with your settings too if you want them, and import them on another PC.
 
+**Or duplicate one** to start a new group from it: Duplicate group in its menu puts a copy, named like "Work (2)", right above it.
+
 **Or make a group from what you already have**: a folder, a handful of files, or a plain list with one path or app per line.
 
 <p align="center">
@@ -394,7 +398,7 @@ Uninstall an app that is in a group and its tile dims and takes a small mark rat
 
 ### Light, dark, and your call on everything
 
-**There is a full light theme and a full dark one**, and it will follow Windows if you would rather not choose. Every screenshot on this page is the dark theme; the light one is the same app in daylight. Then: how many rows a flyout has and how many lines a name gets, whether it opens centered on its button or lined up on an app, what the other previews do when you close one, whether it starts with Windows. Every setting shows you a picture of what it does rather than describing it.
+**There is a full light theme and a full dark one**, and it will follow Windows if you would rather not choose. Every screenshot on this page is the dark theme; the light one is the same app in daylight. Then: how many rows a flyout has and how many lines a name gets, whether it opens centered on its button or lined up on an app, what the other previews do when you close one, whether it starts with Windows. Every setting shows you a picture of what it does rather than describing it, and Settings, each group's page and Create & Manage groups each keep their own undo and redo.
 
 </td>
 </tr>
@@ -422,7 +426,7 @@ Pick a template, drop in a picture, or open the designer and draw one.
 
 ### 3. Pin it
 
-Save, and a small window holds your group's icon. **Drag it out of that window onto your taskbar**, where you want it to sit. If you would rather go through the shortcuts folder, there is a setting for that, and right click and **Pin to taskbar** works from there too.
+Save, and a small window holds your group's icon. **Drag it out of that window onto your taskbar**, where you want it to sit. If you would rather go through the shortcuts folder, there is a setting for that, and right click and **Pin to taskbar** works from there too. Every group's menu has **Pin to taskbar** as well, and **Unpin from taskbar** once it is pinned.
 
 <p align="center">
   <img src="media/pin-it.gif" width="620" alt="The group's icon dragged out of the app and dropped onto the taskbar, where it becomes a pinned button">
@@ -475,15 +479,15 @@ Each warm figure is the middle of six opens. The C++ times start when the click'
 
 | | C++ version | C# version |
 |---|---|---|
-| The setup program | **3.9 MB** | About 48 MB |
-| On disk once installed | **About 6 MB** | About 160 MB |
+| The setup program | **4.1 MB** | About 48 MB |
+| On disk once installed | **About 7 MB** | About 160 MB |
 | Files installed | **One program** and its menu icons | The program and about 240 runtime files |
 
 ### Optimization techniques
 
 The same rule as the C# version: the standard techniques, applied where a measurement said they were needed, and every saving below is a before and after on the same PC.
 
-- **No runtime at all.** The whole app is one 5.7 MB program in C++, with Windows' own C runtime underneath. There is nothing to start before your click is answered, which is most of why a cold open went from about 0.8 seconds to about a fifth of one.
+- **No runtime at all.** The whole app is one 6.8 MB program in C++, with Windows' own C runtime underneath. There is nothing to start before your click is answered, which is most of why a cold open went from about 0.8 seconds to about a fifth of one.
 - **One small program for every click.** A pinned group starts the same program, which hands the click to the copy already running down a named pipe and exits, before it has loaded anything it does not need. If no copy is running, that same process becomes the app.
 - **Loading late.** The parts of Windows a click does not need are loaded only when something asks for them: the shell, COM and the drawing libraries after the click is handed over, the accessibility interface only when a screen reader asks, the network library only for the update check. Taking the drawing libraries off the click's own start made every warm open about 4 to 7 ms quicker.
 - **Drawing without the graphics card's driver.** Every window is drawn in software and copied to the screen, so the graphics driver, which costs about 100 MB the moment it loads, never loads at all. The first open of a 14 app group went from **120 MB to 15 MB** with the warm open no slower.
@@ -500,7 +504,7 @@ The same rule as the C# version: the standard techniques, applied where a measur
 - **A very large group costs more**, as the table shows: 215 apps takes 59 ms where a dozen takes about 30.
 - **An open after a pause is a few ms slower**, because two seconds after a flyout closes its pages are handed back to Windows, which is what keeps Task Manager's figure under 1 MB: 3 to 10 ms, depending on the size of the group.
 - **Memory grows with what you have opened.** Each app's icon is kept once it has been read, so opening every app of a 215 app group takes the app from about 20 MB to about 57 MB, and it stays there rather than being read again.
-- **A cold open after a long gap, on a machine short of memory, is slower**, because Windows has to read the program off the disk first. At 6 MB there is much less to read than there was. Turning on "start with Windows" moves that cost to sign-in.
+- **A cold open after a long gap, on a machine short of memory, is slower**, because Windows has to read the program off the disk first. At 7 MB there is much less to read than there was. Turning on "start with Windows" moves that cost to sign-in.
 - **None of these numbers is flattered by the build.** They were taken on a release build of the same code the setup program installs, which differs only in the names it gives its folder and taskbar identity.
 
 ---
@@ -529,7 +533,7 @@ MaGrouper is a **one-time purchase**: pay once and it is yours, with every futur
 
 - Windows 11, 64 bit. It runs on Windows 10 but the taskbar behaves differently and is untested.
 - Nothing else. There is no runtime to install, and none inside the installer either.
-- About 6 MB on disk once installed.
+- About 7 MB on disk once installed.
 
 ---
 
@@ -551,7 +555,7 @@ Saving a group opens a small window holding its icon, and **you drag that onto y
 
 There is a setting that goes the older way instead: the shortcuts folder opens with the group's shortcut already selected, and you drag it out of there or right click and choose Pin to taskbar.
 
-Unpinning is entirely by hand either way, because no program may unpin a taskbar button on Windows 11, and the app names which icons to remove.
+Unpinning is entirely by hand either way, because no program may unpin a taskbar button on Windows 11, and the app names which icons to remove. Unpin from taskbar in a group's menu shows the one step to take.
 
 </details>
 
