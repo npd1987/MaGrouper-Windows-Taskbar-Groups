@@ -177,7 +177,9 @@ Open a group, press the pen, and the flyout itself becomes editable in place.
   <sub>The list view, in two columns. The dimmed Teams tile is an app that is no longer installed.</sub>
 </p>
 
-Every one of those is a global setting with a per group override, so your groups can all match, or each one can be its own thing. Where a flyout opens is yours too: centered on its button, lined up on its left hand app, or lined up on its right hand app.
+**Give it a look.** A solid color, a gradient, see-through glass (Frosted or Clear) or Windows Mica, with a live preview and ready-made quick looks; the color button in the visual editor goes straight there. **And an opening animation**: five styles at the speed you choose, or none.
+
+Every one of those is a global setting with a per group override, so your groups can all match, or each one can be its own thing. A group's own choices sit together on its page under Custom settings, and Switch all to global puts them all back in one click. Even the pen and gear have a say: right click them to choose when they show, for one group or for all. Where a flyout opens is yours too: centered on its button, lined up on its left hand app, or lined up on its right hand app.
 
 ---
 
@@ -304,6 +306,8 @@ Every app, file and folder in a group has its own start options, so one tile can
 
 **Export your groups to a file**, with your settings too if you want them, and import them on another PC.
 
+**Or duplicate one** to start a new group from it: Duplicate group in its menu puts a copy, named like "Work (2)", right above it.
+
 **Or make a group from what you already have**: a folder, a handful of files, or a plain list with one path or app per line.
 
 <p align="center">
@@ -327,26 +331,6 @@ Every app, file and folder in a group has its own start options, so one tile can
 **Put a desktop flyout anywhere.** In its visual editor, drag the grab bar and the flyout moves freely, to any edge or corner of the screen, and once it has moved you can resize it from all four sides. It remembers its spot, and a right click on the grab bar takes it back to where it started.
 
 **Drop a group's desktop icon into any group** and it goes in as a group inside the group.
-
----
-
-## New since 2.2.0
-
-**Make a flyout look the way you like.** Solid color, gradient, see-through glass (Frosted or Clear) or Windows Mica, with a live preview and ready-made quick looks. Give every group one look, or give a group its own. The color button in the visual editor goes straight to a group's look.
-
-**Groups open with an animation.** Pick from five styles and set the speed, or turn it off. An optional switch counts the animation's time from your click, so a group is fully open sooner.
-
-**Duplicate a group** from its ⋯ menu, from its page, or with a right click in the side list. The copy is named the way Windows names a copy, "Work (2)", appears right above the original, and one Undo takes it back.
-
-**Pin to taskbar and Unpin from taskbar in every group menu.** Windows doesn't let an app pin or unpin itself, so MaGrouper walks you through it, and unpinning is a single step.
-
-**Choose when the pen and gear show.** Right click them on an open group to set it for that group or for every group. The groups that keep their own setting are listed right there, and a click on one opens its setting.
-
-**Custom settings, and Switch all to global.** A group's own settings sit together in its Custom settings card, marked Custom, and one click puts them all back on the global settings.
-
-**Undo and redo on more pages.** Settings, each group's page and Create & Manage groups each have their own undo and redo, and the change you undo scrolls into view and glows.
-
-The full list is in the [release notes](https://anythinguseful.dev/magrouper/changelog/).
 
 ---
 
@@ -414,7 +398,7 @@ Uninstall an app that is in a group and its tile dims and takes a small mark rat
 
 ### Light, dark, and your call on everything
 
-**There is a full light theme and a full dark one**, and it will follow Windows if you would rather not choose. Every screenshot on this page is the dark theme; the light one is the same app in daylight. Then: how many rows a flyout has and how many lines a name gets, whether it opens centered on its button or lined up on an app, what the other previews do when you close one, whether it starts with Windows. Every setting shows you a picture of what it does rather than describing it.
+**There is a full light theme and a full dark one**, and it will follow Windows if you would rather not choose. Every screenshot on this page is the dark theme; the light one is the same app in daylight. Then: how many rows a flyout has and how many lines a name gets, whether it opens centered on its button or lined up on an app, what the other previews do when you close one, whether it starts with Windows. Every setting shows you a picture of what it does rather than describing it, and Settings, each group's page and Create & Manage groups each keep their own undo and redo.
 
 </td>
 </tr>
@@ -442,7 +426,7 @@ Pick a template, drop in a picture, or open the designer and draw one.
 
 ### 3. Pin it
 
-Save, and a small window holds your group's icon. **Drag it out of that window onto your taskbar**, where you want it to sit. If you would rather go through the shortcuts folder, there is a setting for that, and right click and **Pin to taskbar** works from there too.
+Save, and a small window holds your group's icon. **Drag it out of that window onto your taskbar**, where you want it to sit. If you would rather go through the shortcuts folder, there is a setting for that, and right click and **Pin to taskbar** works from there too. Every group's menu has **Pin to taskbar** as well, and **Unpin from taskbar** once it is pinned.
 
 <p align="center">
   <img src="media/pin-it.gif" width="620" alt="The group's icon dragged out of the app and dropped onto the taskbar, where it becomes a pinned button">
@@ -571,7 +555,7 @@ Saving a group opens a small window holding its icon, and **you drag that onto y
 
 There is a setting that goes the older way instead: the shortcuts folder opens with the group's shortcut already selected, and you drag it out of there or right click and choose Pin to taskbar.
 
-Unpinning is entirely by hand either way, because no program may unpin a taskbar button on Windows 11, and the app names which icons to remove.
+Unpinning is entirely by hand either way, because no program may unpin a taskbar button on Windows 11, and the app names which icons to remove. Unpin from taskbar in a group's menu shows the one step to take.
 
 </details>
 
