@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.2.2-0e7490">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.2.3-0e7490">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2011-0e7490">
   <img alt="Nothing else to install" src="https://img.shields.io/badge/nothing%20else%20to%20install-8250df">
   <img alt="One-time purchase" src="https://img.shields.io/badge/one--time%20purchase-yours%20for%20life-9a6700">
@@ -18,7 +18,7 @@
 <div align="center">
 <table>
 <tr>
-<th align="center">MaGrouper 2.2.2 &nbsp;(new)</th>
+<th align="center">MaGrouper 2.2.3 &nbsp;(new)</th>
 <th align="center">MaGrouper Classic 2.1.9</th>
 </tr>
 <tr>
@@ -26,22 +26,22 @@
 <td align="center">.NET / WPF &middot; about 48 MB download<br>Free, no longer updated</td>
 </tr>
 <tr>
-<td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.2 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fsold.json"></a></td>
+<td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.3 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fsold.json"></a></td>
 <td align="center"><a href="../../releases"><img alt="Classic downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fdownloads.json"></a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://anythinguseful.dev/magrouper"><b>Buy MaGrouper 2.2.2</b></a></td>
+<td align="center"><a href="https://anythinguseful.dev/magrouper"><b>Buy MaGrouper 2.2.3</b></a></td>
 <td align="center"><a href="../../releases/tag/v2.1.9"><b>Download Classic free</b></a> (GitHub)</td>
 </tr>
 <tr>
-<td align="center"><sub><a href="https://anythinguseful.dev/magrouper/changelog/">2.2.2 release notes</a> &middot; <a href="https://anythinguseful.dev/magrouper/redownload/">Already bought it? Download again</a></sub></td>
+<td align="center"><sub><a href="https://anythinguseful.dev/magrouper/changelog/">2.2.3 release notes</a> &middot; <a href="https://anythinguseful.dev/magrouper/redownload/">Already bought it? Download again</a></sub></td>
 <td align="center"><sub><a href="../../releases">Classic release notes</a></sub></td>
 </tr>
 </table>
 </div>
 
 <p align="center">
-  No subscription, no account, no telemetry. The rest of this page describes 2.2.2.
+  No subscription, no account, no telemetry. The rest of this page describes 2.2.3.
 </p>
 
 <p align="center">
@@ -75,6 +75,8 @@ Select what you want, with Ctrl or Shift for several at once, and drag them acro
 </p>
 
 **Add to a group from every tab.** Pick apps, folders or files in any tab and send them to a group with a button, no drag needed. **And add groups from a group's own Add panel**, so a group can go inside another one without leaving the page you are on.
+
+**Rename a group right on its card**, and the name is kept the moment you click anywhere else, with a check mark to say so. **Tidy up several at once**: select groups in the Groups tab and right click to delete them together. It asks first, and one undo brings them all back.
 
 ---
 
@@ -152,7 +154,7 @@ Open a group, press the pen, and the flyout itself becomes editable in place.
 
 **Drag an edge and the grid reflows.** One row becomes two, or five. You are dragging tiles into place rather than stretching a box, so the flyout only ever holds whole rows and never has empty space in it.
 
-**Or make it a list.** Each app becomes a wide card with its name beside its icon, in one column or several, for groups where the names matter more than the pictures.
+**Or make it a list.** Each app becomes a wide card with its name beside its icon, in one column or several, for groups where the names matter more than the pictures. Switch a list of several columns back to a grid and the grid keeps those columns.
 
 **Names, from five lines down to none.** A column of choices sits beside the flyout while you edit, and the lowest is **No names**: clean icons and nothing else.
 
@@ -487,7 +489,7 @@ Each warm figure is the middle of six opens. The C++ times start when the click'
 
 The same rule as the C# version: the standard techniques, applied where a measurement said they were needed, and every saving below is a before and after on the same PC.
 
-- **No runtime at all.** The whole app is one 6.8 MB program in C++, with Windows' own C runtime underneath. There is nothing to start before your click is answered, which is most of why a cold open went from about 0.8 seconds to about a fifth of one.
+- **No runtime at all.** The whole app is one 6.9 MB program in C++, with Windows' own C runtime underneath. There is nothing to start before your click is answered, which is most of why a cold open went from about 0.8 seconds to about a fifth of one.
 - **One small program for every click.** A pinned group starts the same program, which hands the click to the copy already running down a named pipe and exits, before it has loaded anything it does not need. If no copy is running, that same process becomes the app.
 - **Loading late.** The parts of Windows a click does not need are loaded only when something asks for them: the shell, COM and the drawing libraries after the click is handed over, the accessibility interface only when a screen reader asks, the network library only for the update check. Taking the drawing libraries off the click's own start made every warm open about 4 to 7 ms quicker.
 - **Drawing without the graphics card's driver.** Every window is drawn in software and copied to the screen, so the graphics driver, which costs about 100 MB the moment it loads, never loads at all. The first open of a 14 app group went from **120 MB to 15 MB** with the warm open no slower.
@@ -594,7 +596,7 @@ $3, once. Every future update, on every computer you use, with no subscription, 
 <details>
 <summary>Is there still a free version?</summary>
 
-Yes. MaGrouper Classic 2.1.9, the original C# version, stays free on the [releases page](../../releases/tag/v2.1.9). It won't be updated again; new features such as groups on the desktop are in 2.2.2.
+Yes. MaGrouper Classic 2.1.9, the original C# version, stays free on the [releases page](../../releases/tag/v2.1.9). It won't be updated again; new features such as groups on the desktop are in 2.2.3.
 
 </details>
 
