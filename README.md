@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.2.3-0e7490">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.2.4-0e7490">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2011-0e7490">
   <img alt="Nothing else to install" src="https://img.shields.io/badge/nothing%20else%20to%20install-8250df">
   <img alt="One-time purchase" src="https://img.shields.io/badge/one--time%20purchase-yours%20for%20life-9a6700">
@@ -18,7 +18,7 @@
 <div align="center">
 <table>
 <tr>
-<th align="center">MaGrouper 2.2.3 &nbsp;(new)</th>
+<th align="center">MaGrouper 2.2.4 &nbsp;(new)</th>
 <th align="center">MaGrouper Classic 2.1.9</th>
 </tr>
 <tr>
@@ -26,22 +26,22 @@
 <td align="center">.NET / WPF &middot; about 48 MB download<br>Free, no longer updated</td>
 </tr>
 <tr>
-<td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.3 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fsold.json"></a></td>
+<td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.4 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fsold.json"></a></td>
 <td align="center"><a href="../../releases"><img alt="Classic downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fdownloads.json"></a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://anythinguseful.dev/magrouper"><b>Buy MaGrouper 2.2.3</b></a></td>
+<td align="center"><a href="https://anythinguseful.dev/magrouper"><b>Buy MaGrouper 2.2.4</b></a></td>
 <td align="center"><a href="../../releases/latest"><b>Download Classic free</b></a> (GitHub)</td>
 </tr>
 <tr>
-<td align="center"><sub><a href="https://anythinguseful.dev/magrouper/changelog/">2.2.3 release notes</a> &middot; <a href="https://anythinguseful.dev/magrouper/redownload/">Already bought it? Download again</a></sub></td>
+<td align="center"><sub><a href="https://anythinguseful.dev/magrouper/changelog/">2.2.4 release notes</a> &middot; <a href="https://anythinguseful.dev/magrouper/redownload/">Already bought it? Download again</a></sub></td>
 <td align="center"><sub><a href="../../releases">Classic release notes</a></sub></td>
 </tr>
 </table>
 </div>
 
 <p align="center">
-  No subscription, no account, no telemetry. The rest of this page describes 2.2.3.
+  No subscription, no account, no telemetry. The rest of this page describes 2.2.4.
 </p>
 
 <p align="center">
@@ -596,7 +596,7 @@ $3, once. Every future update, on every computer you use, with no subscription, 
 <details>
 <summary>Is there still a free version?</summary>
 
-Yes. MaGrouper Classic 2.1.9, the original C# version, stays free on the [releases page](../../releases/latest). It won't be updated again; new features such as groups on the desktop are in 2.2.3.
+Yes. MaGrouper Classic 2.1.9, the original C# version, stays free on the [releases page](../../releases/latest). It won't be updated again; new features such as groups on the desktop are in 2.2.4.
 
 </details>
 
