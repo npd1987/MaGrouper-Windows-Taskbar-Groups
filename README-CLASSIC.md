@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>Download for Windows 11</b></a>
+  <a href="../../releases/tag/v2.1.9"><b>Download for Windows 11</b></a>
   &nbsp;&middot;&nbsp;
   <a href="../../releases">Release notes</a>
 </p>
@@ -483,7 +483,7 @@ This is how the app is kept quick and light. Nothing here is exotic: they are th
 
 ## Installing
 
-1. Download `MaGrouperSetup.exe` from the [latest release](../../releases/latest).
+1. Download `MaGrouperSetup.exe` from the [latest release](../../releases/tag/v2.1.9).
 2. Run it. Choose **More info**, then **Run anyway**, see the note below.
 3. The wizard asks whether to install for everybody or just you, and where. The defaults are for all users and `C:\Program Files\MaGrouper`.
 
@@ -501,7 +501,7 @@ In PowerShell, in the folder you downloaded it to:
 Get-FileHash .\MaGrouperSetup.exe -Algorithm SHA256
 ```
 
-Compare that against the hash shown beside `MaGrouperSetup.exe` on the [latest release](../../releases/latest). **If they do not match, delete the file**, and please open an issue saying where you got it from.
+Compare that against the hash shown beside `MaGrouperSetup.exe` on the [latest release](../../releases/tag/v2.1.9). **If they do not match, delete the file**, and please open an issue saying where you got it from.
 
 You can also see what any machine makes of it by uploading the installer to [VirusTotal](https://www.virustotal.com/), which runs it past around seventy scanners at once. A handful of them flag unsigned installers on principle, so expect that rather than a clean sweep.
 
