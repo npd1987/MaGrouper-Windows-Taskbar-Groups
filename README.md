@@ -596,7 +596,7 @@ $3, once. Every future update, on every computer you use, with no subscription, 
 <details>
 <summary>Is there still a free version?</summary>
 
-Yes. MaGrouper Classic 2.1.9, the original C# version, stays free on the [releases page](../../releases/latest). It won't be updated again; new features such as groups on the desktop are in 2.2.3.
+Yes. MaGrouper Classic 2.1.9, the original C# version, stays free on the [releases page](../../releases/latest). It won't be updated again; new features such as groups on the desktop are in 2.2.4.
 
 </details>
 
