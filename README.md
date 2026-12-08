@@ -23,7 +23,7 @@
 </tr>
 <tr>
 <td align="center">Native C++ &middot; 4.1 MB download<br>$3 once, every update included</td>
-<td align="center">.NET / WPF &middot; about 48 MB download<br>Free, no new features</td>
+<td align="center">.NET / WPF &middot; about 48 MB download<br>Free, no longer updated</td>
 </tr>
 <tr>
 <td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.4 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fsold.json"></a></td>
@@ -596,7 +596,7 @@ $3, once. Every future update, on every computer you use, with no subscription, 
 <details>
 <summary>Is there still a free version?</summary>
 
-Yes. MaGrouper Classic 2.1.99, the original C# version, stays free on the [releases page](../../releases/latest). It won't get new features; new features such as groups on the desktop are in 2.2.4.
+Yes. MaGrouper Classic 2.1.99, the original C# version, stays free on the [releases page](../../releases/latest). It won't be updated again; new features such as groups on the desktop are in 2.2.4.
 
 </details>
 
@@ -634,7 +634,7 @@ Copyright (c) 2026 Noah P Davidson. All rights reserved.
 **It is sold in one place: [anythinguseful.dev](https://anythinguseful.dev/magrouper).** If you find it on a download portal, a mirror, a torrent or any other app store, that copy did not come from here, nobody has checked what is in it, and I would be glad to hear about it on the [issues page](../../issues).
 
 > [!NOTE]
-> **The free C# version, MaGrouper Classic 2.1.99, stays free** on the [releases page](../../releases/latest). It has every feature up to 2.1.9, and it won't get new ones. Its original page is kept in full in [README-CLASSIC.md](README-CLASSIC.md). Groups on the desktop, the speed and memory figures above, and every new feature from here on are in the paid version. The paid version's installer can replace the classic one and keep all your groups.
+> **The free C# version, MaGrouper Classic 2.1.99, stays free** on the [releases page](../../releases/latest). It has everything up to 2.1.9, and it will not be updated again. Its original page is kept in full in [README-CLASSIC.md](README-CLASSIC.md). Groups on the desktop, the speed and memory figures above, and every new feature from here on are in the paid version. The paid version's installer can replace the classic one and keep all your groups.
 
 > [!NOTE]
 > **The "Source code" archives on a release are not the source code of the app.** GitHub attaches a zip and a tar.gz to every release automatically, and they hold a copy of *this repository*, which is this page and its pictures. The app is not open source and its code has never been in here.
