@@ -22,7 +22,7 @@
 <th align="center">MaGrouper Classic 2.1.99</th>
 </tr>
 <tr>
-<td align="center">Native C++ &middot; 4.1 MB download<br>$3 once, every update included</td>
+<td align="center">Native C++ &middot; 4.1 MB download<br>$2.99 once, every update included</td>
 <td align="center">.NET / WPF &middot; about 48 MB download<br>Free, no longer updated</td>
 </tr>
 <tr>
@@ -589,7 +589,7 @@ The uninstaller offers to remove your groups, the icons it composed and the shor
 <details>
 <summary>How much is it, and what do I get?</summary>
 
-$3, once. Every future update, on every computer you use, with no subscription, no account and no license key. Full refund within 14 days, no questions asked.
+$2.99, once. Every future update, on every computer you use, with no subscription, no account and no license key. Full refund within 14 days, no questions asked.
 
 </details>
 
