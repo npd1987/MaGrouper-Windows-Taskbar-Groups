@@ -5,7 +5,7 @@
 <h1 align="center">MaGrouper: Taskbar groups for Windows 11</h1>
 
 <p align="center">
-  MaGrouper adds taskbar groups to Windows 11: pin a group of apps, folders and files to the taskbar, and click it to open them with live window previews.
+  MaGrouper adds taskbar groups to Windows 11. Pin a group of apps, folders, and files, click it, and they pop up right above it with live window previews. Drag the group's edge in the visual editor and it reflows live into any shape. Native C++, so a group opens in under 0.1 seconds.
 </p>
 
 <p align="center">
@@ -51,6 +51,17 @@
 <p align="center">
   <sub>One click on a group icon. Recorded on a real Windows 11 taskbar.</sub>
 </p>
+
+## What sets it apart
+
+- **Drag to any shape.** Drag a group's edge in the visual editor and it reflows as you go, from one long row to a tall grid or a list in several columns.
+- **Native C++ speed.** A group opens in 29 to 59 ms on a 2020 laptop, uses no CPU while it waits, and needs no .NET.
+- **Live window previews,** then a full-size peek at the real window.
+- **Drag and drop almost anywhere.** Onto any group, a group's page, or the open visual editor, from File Explorer too. Right-click works as well.
+- **Groups inside groups,** any depth, each with its own shape, look, and settings.
+- **A real icon designer** with templates and saved drafts, which can also change any app's icon in Windows.
+
+See how it compares with other taskbar group apps: [MaGrouper vs Taskbar Groups, App Group, and others](https://anythinguseful.dev/magrouper/taskbar-groups-alternative/).
 
 ---
 
