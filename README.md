@@ -59,6 +59,8 @@
 - **Live window previews,** then a full-size peek at the real window.
 - **Drag and drop almost anywhere.** Onto any group, a group's page, or the open visual editor, from File Explorer too. Right-click works as well.
 - **Groups inside groups,** any depth, each with its own shape, look, and settings.
+- **Groups on your desktop too.** The flyout follows the icon wherever you move it, or always opens in the one spot you pick. Groups inside it open from the desktop as well.
+- **One look for all, or each its own.** A solid color, a gradient, Frosted or Clear glass, or Windows Mica. Set it once for every flyout, or give any flyout its own.
 - **A real icon designer** with templates and saved drafts, which can also change any app's icon in Windows.
 
 See how it compares with other taskbar group apps: [MaGrouper vs Taskbar Groups, App Group, and others](https://anythinguseful.dev/magrouper/taskbar-groups-alternative/).
