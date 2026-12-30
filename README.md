@@ -37,6 +37,9 @@
 <td align="center"><sub><a href="https://anythinguseful.dev/magrouper/changelog/">2.2.6 release notes</a> &middot; <a href="https://anythinguseful.dev/magrouper/redownload/">Already bought it? Download again</a></sub></td>
 <td align="center"><sub><a href="../../releases">Classic release notes</a></sub></td>
 </tr>
+<tr>
+<td align="center" colspan="2">Not sure which one? <a href="https://anythinguseful.dev/magrouper/classic-vs-new/"><b>Compare Classic and the new version side by side</b></a></td>
+</tr>
 </table>
 </div>
 
@@ -611,6 +614,8 @@ $2.99, once. Every future update, on every computer you use, with no subscriptio
 
 Yes. MaGrouper Classic 2.1.100, the original C# version, stays free on the [releases page](../../releases/latest). It won't be updated again; new features such as groups on the desktop are in 2.2.6.
 
+The [side-by-side comparison](https://anythinguseful.dev/magrouper/classic-vs-new/) lists every difference between the two.
+
 </details>
 
 <details>
@@ -647,7 +652,7 @@ Copyright (c) 2026 Noah P Davidson. All rights reserved.
 **It is sold in one place: [anythinguseful.dev](https://anythinguseful.dev/magrouper).** If you find it on a download portal, a mirror, a torrent or any other app store, that copy did not come from here, nobody has checked what is in it, and I would be glad to hear about it on the [issues page](../../issues).
 
 > [!NOTE]
-> **The free C# version, MaGrouper Classic 2.1.100, stays free** on the [releases page](../../releases/latest). It has everything up to 2.1.9, and it will not be updated again. Its original page is kept in full in [README-CLASSIC.md](README-CLASSIC.md). Groups on the desktop, the speed and memory figures above, and every new feature from here on are in the paid version. The paid version's installer can replace the classic one and keep all your groups.
+> **The free C# version, MaGrouper Classic 2.1.100, stays free** on the [releases page](../../releases/latest). It has everything up to 2.1.9, and it will not be updated again. Its original page is kept in full in [README-CLASSIC.md](README-CLASSIC.md). Groups on the desktop, the speed and memory figures above, and every new feature from here on are in the paid version. The paid version's installer can replace the classic one and keep all your groups. [See every difference between the two](https://anythinguseful.dev/magrouper/classic-vs-new/).
 
 > [!NOTE]
 > **The "Source code" archives on a release are not the source code of the app.** GitHub attaches a zip and a tar.gz to every release automatically, and they hold a copy of *this repository*, which is this page and its pictures. The app is not open source and its code has never been in here.
