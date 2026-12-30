@@ -23,6 +23,10 @@
 </p>
 
 <p align="center">
+  There is a newer MaGrouper, rebuilt in native C++. <a href="https://anythinguseful.dev/magrouper/classic-vs-new/"><b>Compare Classic and the new version side by side</b></a>
+</p>
+
+<p align="center">
   One file, about 47 MB. No .NET to install, no account, no telemetry.
 </p>
 
