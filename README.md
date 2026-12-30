@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.2.6-0e7490">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.2.7-0e7490">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2011-0e7490">
   <img alt="Nothing else to install" src="https://img.shields.io/badge/nothing%20else%20to%20install-8250df">
   <img alt="One-time purchase" src="https://img.shields.io/badge/one--time%20purchase-yours%20for%20life-9a6700">
@@ -18,7 +18,7 @@
 <div align="center">
 <table>
 <tr>
-<th align="center">MaGrouper 2.2.6 &nbsp;(new)</th>
+<th align="center">MaGrouper 2.2.7 &nbsp;(new)</th>
 <th align="center">MaGrouper Classic 2.1.100</th>
 </tr>
 <tr>
@@ -26,15 +26,15 @@
 <td align="center">.NET / WPF &middot; about 48 MB download<br>Free, no longer updated</td>
 </tr>
 <tr>
-<td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.6 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fsold.json"></a></td>
+<td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.7 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fsold.json"></a></td>
 <td align="center"><a href="../../releases"><img alt="Classic downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fdownloads.json"></a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://anythinguseful.dev/magrouper"><b>Buy MaGrouper 2.2.6</b></a></td>
+<td align="center"><a href="https://anythinguseful.dev/magrouper"><b>Buy MaGrouper 2.2.7</b></a></td>
 <td align="center"><a href="../../releases/latest"><b>Download Classic free</b></a> (GitHub)</td>
 </tr>
 <tr>
-<td align="center"><sub><a href="https://anythinguseful.dev/magrouper/changelog/">2.2.6 release notes</a> &middot; <a href="https://anythinguseful.dev/magrouper/redownload/">Already bought it? Download again</a></sub></td>
+<td align="center"><sub><a href="https://anythinguseful.dev/magrouper/changelog/">2.2.7 release notes</a> &middot; <a href="https://anythinguseful.dev/magrouper/redownload/">Already bought it? Download again</a></sub></td>
 <td align="center"><sub><a href="../../releases">Classic release notes</a></sub></td>
 </tr>
 <tr>
@@ -44,7 +44,7 @@
 </div>
 
 <p align="center">
-  No subscription, no account, no telemetry. The rest of this page describes 2.2.6.
+  No subscription, no account, no telemetry. The rest of this page describes 2.2.7.
 </p>
 
 <p align="center">
@@ -416,7 +416,7 @@ Uninstall an app that is in a group and its tile dims and takes a small mark rat
 
 ### Light, dark, and your call on everything
 
-**There is a full light theme and a full dark one**, and it will follow Windows if you would rather not choose. Every screenshot on this page is the dark theme; the light one is the same app in daylight. Then: how many rows a flyout has and how many lines a name gets, whether it opens centered on its button or lined up on an app, what the other previews do when you close one, whether it starts with Windows. Every setting shows you a picture of what it does rather than describing it, and Settings, each group's page and Create & Manage groups each keep their own undo and redo.
+**There is a full light theme and a full dark one**, and it will follow Windows if you would rather not choose. Every screenshot on this page is the dark theme; the light one is the same app in daylight. Then: how many rows a flyout has and how many lines a name gets, whether it opens centered on its button or lined up on an app, what the other previews do when you close one, whether it starts with Windows. Every setting shows you a picture of what it does rather than describing it, and Settings, each group's page and Create & Manage groups each keep their own undo and redo. Found a bug or have an idea? "Send feedback" in Settings opens a short form, no account needed.
 
 </td>
 </tr>
@@ -612,7 +612,7 @@ $2.99, once. Every future update, on every computer you use, with no subscriptio
 <details>
 <summary>Is there still a free version?</summary>
 
-Yes. MaGrouper Classic 2.1.100, the original C# version, stays free on the [releases page](../../releases/latest). It won't be updated again; new features such as groups on the desktop are in 2.2.6.
+Yes. MaGrouper Classic 2.1.100, the original C# version, stays free on the [releases page](../../releases/latest). It won't be updated again; new features such as groups on the desktop are in 2.2.7.
 
 The [side-by-side comparison](https://anythinguseful.dev/magrouper/classic-vs-new/) lists every difference between the two.
 
