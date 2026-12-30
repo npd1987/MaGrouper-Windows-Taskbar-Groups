@@ -8,7 +8,9 @@ on:
   release:
     types: [published, edited, deleted]
   schedule:
-    - cron: "17 * * * *"
+    # GitHub skips many scheduled runs (an hourly one really ran every 4 to 8 hours),
+    # so ask four times an hour to keep the numbers closer to current.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
