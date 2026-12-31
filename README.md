@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.2.7-0e7490">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.2.8-0e7490">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2011-0e7490">
   <img alt="Nothing else to install" src="https://img.shields.io/badge/nothing%20else%20to%20install-8250df">
   <img alt="One-time purchase" src="https://img.shields.io/badge/one--time%20purchase-yours%20for%20life-9a6700">
@@ -18,7 +18,7 @@
 <div align="center">
 <table>
 <tr>
-<th align="center">MaGrouper 2.2.7 &nbsp;(new)</th>
+<th align="center">MaGrouper 2.2.8 &nbsp;(new)</th>
 <th align="center">MaGrouper Classic 2.1.100</th>
 </tr>
 <tr>
@@ -26,15 +26,15 @@
 <td align="center">.NET / WPF &middot; about 48 MB download<br>Free, no longer updated</td>
 </tr>
 <tr>
-<td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.7 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fsold.json"></a></td>
+<td align="center"><a href="https://anythinguseful.dev/magrouper"><img alt="2.2.8 downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fsold.json"></a></td>
 <td align="center"><a href="../../releases"><img alt="Classic downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnpd1987%2FMaGrouper-Windows-Taskbar-Groups%2Fbadges%2Fdownloads.json"></a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://anythinguseful.dev/magrouper"><b>Buy MaGrouper 2.2.7</b></a></td>
+<td align="center"><a href="https://anythinguseful.dev/magrouper"><b>Buy MaGrouper 2.2.8</b></a></td>
 <td align="center"><a href="../../releases/latest"><b>Download Classic free</b></a> (GitHub)</td>
 </tr>
 <tr>
-<td align="center"><sub><a href="https://anythinguseful.dev/magrouper/changelog/">2.2.7 release notes</a> &middot; <a href="https://anythinguseful.dev/magrouper/redownload/">Already bought it? Download again</a></sub></td>
+<td align="center"><sub><a href="https://anythinguseful.dev/magrouper/changelog/">2.2.8 release notes</a> &middot; <a href="https://anythinguseful.dev/magrouper/redownload/">Already bought it? Download again</a></sub></td>
 <td align="center"><sub><a href="../../releases">Classic release notes</a></sub></td>
 </tr>
 <tr>
@@ -44,7 +44,7 @@
 </div>
 
 <p align="center">
-  No subscription, no account, no telemetry. The rest of this page describes 2.2.7.
+  No subscription, no account, no telemetry. The rest of this page describes 2.2.8.
 </p>
 
 <p align="center">
@@ -60,6 +60,7 @@
 - **Drag to any shape.** Drag a group's edge in the visual editor and it reflows as you go, from one long row to a tall grid or a list in several columns.
 - **Native C++ speed.** A group opens in 29 to 59 ms on a 2020 laptop, uses no CPU while it waits, and needs no .NET.
 - **Live window previews,** then a full-size peek at the real window.
+- **Unread badges** on Slack, Discord, Telegram, WhatsApp, and more, right on their icons in a group.
 - **Drag and drop almost anywhere.** Onto any group, a group's page, or the open visual editor, from File Explorer too. Right-click works as well.
 - **Groups inside groups,** any depth, each with its own shape, look, and settings.
 - **Groups on your desktop too.** The flyout follows the icon wherever you move it, or always opens in the one spot you pick. Groups inside it open from the desktop as well.
@@ -360,7 +361,7 @@ Every app, file and folder in a group has its own start options, so one tile can
 
 ### Live window previews
 
-Hover an app that has windows open and you get a preview of each one, drawn by the same part of Windows the taskbar's own previews use. The title, the app's icon, and a close button on every one.
+Hover an app that has windows open and you get a preview of each one, drawn by the same part of Windows the taskbar's own previews use. The title, the app's icon, and a close button on every one. Files get the same open dot and preview, and when an app has more than one window, the one a click would open is highlighted.
 
 </td>
 <td width="54%"><img src="media/flyout-with-previews.png" width="100%" alt="Previews appearing as apps are hovered"></td>
@@ -505,7 +506,7 @@ Each warm figure is the middle of six opens. The C++ times start when the click'
 
 The same rule as the C# version: the standard techniques, applied where a measurement said they were needed, and every saving below is a before and after on the same PC.
 
-- **No runtime at all.** The whole app is one 6.9 MB program in C++, with Windows' own C runtime underneath. There is nothing to start before your click is answered, which is most of why a cold open went from about 0.8 seconds to about a fifth of one.
+- **No runtime at all.** The whole app is one 7.1 MB program in C++, with Windows' own C runtime underneath. There is nothing to start before your click is answered, which is most of why a cold open went from about 0.8 seconds to about a fifth of one.
 - **One small program for every click.** A pinned group starts the same program, which hands the click to the copy already running down a named pipe and exits, before it has loaded anything it does not need. If no copy is running, that same process becomes the app.
 - **Loading late.** The parts of Windows a click does not need are loaded only when something asks for them: the shell, COM and the drawing libraries after the click is handed over, the accessibility interface only when a screen reader asks, the network library only for the update check. Taking the drawing libraries off the click's own start made every warm open about 4 to 7 ms quicker.
 - **Drawing without the graphics card's driver.** Every window is drawn in software and copied to the screen, so the graphics driver, which costs about 100 MB the moment it loads, never loads at all. The first open of a 14 app group went from **120 MB to 15 MB** with the warm open no slower.
@@ -610,9 +611,23 @@ $2.99, once. Every future update, on every computer you use, with no subscriptio
 </details>
 
 <details>
+<summary>Which apps show unread badges?</summary>
+
+| | Works |
+|---|---|
+| Microsoft To Do, Microsoft Teams, WhatsApp, and other apps that use Windows' own badges | Even when the app is closed |
+| Slack, Telegram | While the app is running, even with its window closed |
+| Discord | While its window is open or minimized |
+| Websites installed as apps from Chrome or Edge, if the site shares an unread count | While its window is open or minimized |
+
+You see a number when the app shares its real count, and a red dot when it only says something is unread. Other apps show nothing. If Slack shows a dot instead of a number after you sign in, turn on Slack in Windows Settings, Personalization, Taskbar, Other system tray icons. MaGrouper reads only the badge, never your messages. Badges are on by default; Settings turns them off.
+
+</details>
+
+<details>
 <summary>Is there still a free version?</summary>
 
-Yes. MaGrouper Classic 2.1.100, the original C# version, stays free on the [releases page](../../releases/latest). It won't be updated again; new features such as groups on the desktop are in 2.2.7.
+Yes. MaGrouper Classic 2.1.100, the original C# version, stays free on the [releases page](../../releases/latest). It won't be updated again; new features such as groups on the desktop are in 2.2.8.
 
 The [side-by-side comparison](https://anythinguseful.dev/magrouper/classic-vs-new/) lists every difference between the two.
 
